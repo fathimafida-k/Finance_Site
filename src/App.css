@@ -1,0 +1,104 @@
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15); 
+}
+
+
+
+
+.recent-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-top: 25px;
+}
+
+
+.recent-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 18px;
+}
+
+
+.transaction-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.green-bg {
+  background: #e8f9ef;
+}
+
+.red-bg {
+  background: #fdecec;
+}
+
+
+.icon {
+  font-size: 18px;
+}
+
+.green {
+  color: #00c853;
+}
+
+.red {
+  color: #d32f2f;
+}
+
+
+.text-section {
+  margin-left: 10px;
+  flex-grow: 1;
+}
+
+.t-title {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+  color: #1a1a1a;
+}
+
+.t-date {
+  font-size: 12px;
+  color: #7a7a7a;
+  margin: 2px 0 0;
+}
+
+
+.amount {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+.divider {
+  border: none;
+  border-bottom: 1px solid #e6e6e6;
+  margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .moneyForm{
+    width:"100vw"
+  }
+}
